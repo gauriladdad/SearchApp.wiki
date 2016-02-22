@@ -27,14 +27,14 @@ Please note: This store history feture currently doesn't work across all browser
 
 ###Running the application 	:
 
-**MAMP (no additional step involved as with Tomcat)  	**
+* MAMP (no additional step involved as with Tomcat)
 
 1. Please click on "Download ZIP" while on the page: https://github.com/gauriladdad/searchapp and unzip it.
 2. Please install MAMP : https://documentation.mamp.info/en/documentation/mamp-windows/
 3. From MAMP application : click  preferences Tab - point webserver to where the unzipped folder is from step 1.
 4. Once MAMP server is started, please hit URL: http://localhost/#/
 
-** Tomcat **
+* Tomcat
 
 1. please install Apache Tomcat 8.0. You can try this video: https://www.youtube.com/watch?v=gE1RAEYzgSw. 
 2. Please click on "Download ZIP" while on the page: https://github.com/gauriladdad/searchapp
