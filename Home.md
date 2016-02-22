@@ -1,10 +1,8 @@
 Welcome to the SearchApp wiki!
 
-Purpose:
-
 This is a search application which allows user to search and browse various images matching to the search criteria. For retrieving results matching the search criteria, this application makes use of Duckduckgo API. This has been primarily built with Javascript and HTML5.
 
-Features:
+### Features:
 
 1. Search for images matching word or phrases
 2. Hover over an image to see description of the image
@@ -13,13 +11,13 @@ Features:
 5. There are some latest features of html5 provided in the application, one of which is retaining the search history (Up-to 5 last search as of now). 
 Please note: This store history feture currently doesn't work across all browsers.
 
-Support:
+### Device Support:
 
 1. This application works well on windows platforms various browsers like: Google chrome, IE and Mozilla Firefox. 
 
 2. It also works well on devices like Apple IPad, Google nexus and Samsung galaxy note.
 
-Tools used:
+### Tools used:
 
 1. Github repository. 
 2. AngularJS
@@ -27,7 +25,21 @@ Tools used:
 4. Masonry grid layout library
 5. Tomcat 7.0.59 server with Java 1.7
 
-Future enhancements:
+###Running the application 	:
+
+**** MAMP (no additional step involved as with Tomcat) **** 	
+1. Please click on "Download ZIP" while on the page: https://github.com/gauriladdad/searchapp and unzip it.
+2. Please install MAMP : https://documentation.mamp.info/en/documentation/mamp-windows/
+3. From MAMP application : click  preferences Tab - point webserver to where the unzipped folder is from step 1.
+4. Once MAMP server is started, please hit URL: http://localhost/#/
+
+**** On Tomcat **** 
+1. please install Apache Tomcat 8.0. You can try this video: https://www.youtube.com/watch?v=gE1RAEYzgSw. 
+2. Please click on "Download ZIP" while on the page: https://github.com/gauriladdad/searchapp
+3. Unzip this and put it under - <Your location of tomat>/webapps folder.
+4. Once the tomcat server is started, you can hit URL : http://localhost:8080/searchapp/#/
+
+### Future enhancements:
 
 1. Paginated view: This feature would paginate loading the images matching search criteria perhaps using the viewport height and width. This will certainly help improve application performance.
 
