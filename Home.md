@@ -2,6 +2,10 @@ Welcome to the SearchApp wiki!
 
 This is a search application which allows user to search and browse various images matching to the search criteria. For retrieving results matching the search criteria, this application makes use of Duckduckgo API. This has been primarily built with Javascript and HTML5.
 
+**Challenging part of the application:** 
+
+As these images are loaded from all over the web each has a _dynamic size and dynamic loading time_ hence the rendering part is the trickiest in this application.
+
 ### Features:
 
 1. Search for images matching word or phrases
