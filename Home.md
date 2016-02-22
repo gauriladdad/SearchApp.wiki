@@ -31,7 +31,7 @@ Please note: This store history feture currently doesn't work across all browser
 
 1. Please click on "Download ZIP" while on the page: https://github.com/gauriladdad/searchapp and unzip it.
 2. Please install MAMP : https://documentation.mamp.info/en/documentation/mamp-windows/
-3. From MAMP application : click  preferences Tab - point webserver to where the unzipped folder is from step 1.
+3. From MAMP application : click  preferences Tab - point webserver to where the unzipped folder is from step 1
 4. Once MAMP server is started, please hit URL: http://localhost/#/
 
 * Tomcat
